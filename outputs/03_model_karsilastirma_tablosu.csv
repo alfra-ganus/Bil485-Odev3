@@ -1,0 +1,3 @@
+Model,Parametre (M),Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1-Score (%),Çıkarım Süresi (ms)
+ResNet50 (Baseline),23.52,100.0,100.0,100.0,100.0,6.52
+SegFormer (MiT-B0),3.32,100.0,100.0,100.0,100.0,8.12
